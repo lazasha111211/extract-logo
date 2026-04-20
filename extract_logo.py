@@ -15,6 +15,10 @@ def extract_logo(image_path, output_path):
     3. 在衣服内部找非黑色像素 = 印花
     4. 结合边缘密度验证
     """
+    if not os.path.isfile(image_path):
+        print(f"错误: 图片文件不存在 - {image_path}")
+        return
+
     with open(image_path, "rb") as f:
         input_data = f.read()
 
