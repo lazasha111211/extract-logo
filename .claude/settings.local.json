@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "WebSearch",
+      "Bash(claude mcp:*)",
+      "Bash(claude skill:*)",
+      "Skill(update-config)",
+      "Read(//Users/lazasha/.claude/**)",
+      "Bash(gh --version)",
+      "Bash(gh auth:*)"
+    ]
+  }
+}
